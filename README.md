@@ -34,6 +34,28 @@ This is the **product hub** for the FacePlugin **ID Document Recognition SDK**. 
 | **Document liveness** | Authenticity checks that reject screen replays, printouts and photocopies |
 | **Field data** | Name, date of birth, document number, expiry, issuing country and more |
 
+## Screenshots
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/Faceplugin-ltd/faceplugin-assets/main/screenshots/document-reader/mobile/home.png" width="240" alt="FacePlugin Document Reader — Home with Camera, Gallery, About and Recognition + Liveness"/>
+&nbsp;
+<img src="https://raw.githubusercontent.com/Faceplugin-ltd/faceplugin-assets/main/screenshots/document-reader/mobile/camera.png" width="240" alt="FacePlugin Document Reader — live camera overlay and Capture for ID scanning"/>
+&nbsp;
+<img src="https://raw.githubusercontent.com/Faceplugin-ltd/faceplugin-assets/main/screenshots/document-reader/mobile/result.png" width="240" alt="FacePlugin Document Reader — Result tab with OCR, MRZ, and barcode fields"/>
+</p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/Faceplugin-ltd/faceplugin-assets/main/screenshots/document-reader/mobile/security.png" width="240" alt="FacePlugin Document Reader — Liveness tab with authenticity and document liveness"/>
+&nbsp;
+<img src="https://raw.githubusercontent.com/Faceplugin-ltd/faceplugin-assets/main/screenshots/document-reader/mobile/images.png" width="240" alt="FacePlugin Document Reader — Images tab with portrait, signature, and document crops"/>
+</p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/Faceplugin-ltd/faceplugin-assets/main/screenshots/document-reader/desktop/demo-ui-result.png" width="560" alt="FacePlugin Document Recognition desktop demo — Result tab"/>
+&nbsp;
+<img src="https://raw.githubusercontent.com/Faceplugin-ltd/faceplugin-assets/main/screenshots/document-reader/desktop/demo-ui-security.png" width="560" alt="FacePlugin Document Recognition desktop demo — Security / document liveness tab"/>
+</p>
+
 ## Choose your platform
 
 | Platform | Repository |
